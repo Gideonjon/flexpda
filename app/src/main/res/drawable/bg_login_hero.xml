@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Placeholder for the hero photo. Drop your photo in as bg_login_hero.jpg/.webp and delete this file. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <gradient
+        android:angle="315"
+        android:centerColor="#2E3B55"
+        android:endColor="#111A2C"
+        android:startColor="#56627A"
+        android:type="linear" />
+</shape>

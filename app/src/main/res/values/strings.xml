@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FLEX+ PDA</string>
+    <string name="brand_name">FLEX+</string>
+    <string name="brand_suffix">PDA</string>
+
+    <!-- Login -->
+    <string name="hero_highlight">One Stop</string>
+    <string name="hero_rest">For All Inventory\nAction</string>
+    <string name="login_title">Login</string>
+    <string name="login_subtitle">Please enter your email and password</string>
+    <string name="label_client_id">Enter Client ID</string>
+    <string name="label_user_id">User ID</string>
+    <string name="label_password">Password</string>
+    <string name="label_server">Server</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="action_process">Process</string>
+    <string name="connected_to">Client %1$s · %2$s</string>
+    <string name="cd_back">Back</string>
+
+    <string-array name="servers">
+        <item>SERVER 1</item>
+        <item>SERVER 2</item>
+        <item>SERVER 3</item>
+    </string-array>
+
+    <string name="error_client_id_required">Enter your Client ID</string>
+    <string name="error_user_id_required">Enter your User ID</string>
+    <string name="error_password_required">Enter your password</string>
+    <string name="error_password_short">Password must be at least 4 characters</string>
+    <string name="error_invalid_credentials">Invalid credentials. Please try again.</string>
+    <string name="error_no_client">Connect to a server first</string>
+
+    <!-- Forgot password -->
+    <string name="reset_title">Reset password</string>
+    <string name="reset_subtitle">Enter the email linked to your account and we\'ll send you a reset link.</string>
+    <string name="label_email">Email address</string>
+    <string name="error_email_invalid">Enter a valid email address</string>
+    <string name="action_send_link">Send reset link</string>
+    <string name="reset_sent">Reset link sent to %1$s</string>
+
+    <!-- Dashboard -->
+    <string name="welcome_back">Welcome back,</string>
+    <string name="account_year_prefix">Account Year</string>
+    <string name="account_year_format">Account Year %1$d</string>
+    <string name="cd_notifications">Notifications</string>
+    <string name="cd_more">More options</string>
+    <string name="cd_copy_phone">Copy phone number</string>
+    <string name="phone_copied">Phone number copied</string>
+    <string name="no_notifications">You\'re all caught up</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="quick_actions_subtitle">Get things done, faster</string>
+    <string name="ai_hint">Tap to automate\nactions with AI</string>
+    <string name="ai_label">AI</string>
+    <string name="pending_sales">Pending Sales</string>
+    <string name="pending_sales_empty">No pending sales. Nice work!</string>
+    <plurals name="pending_sales_subtitle">
+        <item quantity="one">%d item waiting to be completed</item>
+        <item quantity="other">%d items waiting to be completed</item>
+    </plurals>
+    <string name="customer_format">Customer: %1$s</string>
+    <string name="sale_id_format">#%1$s</string>
+    <string name="due_today">Due Today</string>
+    <string name="due_tomorrow">Due Tomorrow</string>
+    <string name="due_in_days">Due in %1$d Days</string>
+    <plurals name="overdue_days">
+        <item quantity="one">Overdue %d day</item>
+        <item quantity="other">Overdue %d days</item>
+    </plurals>
+
+    <!-- Quick actions -->
+    <string name="qa_sell">Sell</string>
+    <string name="qa_stock_item">Stock Item</string>
+    <string name="qa_customers">Customers</string>
+    <string name="qa_sales_report">Sales Report</string>
+    <string name="qa_customer_balances">Customer Balances</string>
+    <string name="qa_receive_goods">Receive Goods</string>
+    <string name="qa_stock_balances">Stock Balances</string>
+    <string name="qa_customer_payments">Customer Payments</string>
+    <string name="qa_credit_sales">Credit Sales</string>
+    <string name="qa_price_list">Manage Price List</string>
+
+    <!-- Menus -->
+    <string name="menu_settings">Settings</string>
+    <string name="menu_profile">Profile</string>
+    <string name="menu_logout">Log out</string>
+    <string name="logout_title">Log out?</string>
+    <string name="logout_message">You\'ll need your Client ID and password to sign in again.</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Bottom bar -->
+    <string name="tab_home">Home</string>
+    <string name="tab_settings">Settings</string>
+    <string name="tab_subscription">Subscription</string>
+    <string name="tab_profile">Profile</string>
+
+    <!-- Feature placeholder -->
+    <string name="feature_ready_title">%1$s</string>
+    <string name="feature_ready_body">This module is wired into navigation and ready to be connected to your inventory API.</string>
+    <string name="action_go_back">Back to dashboard</string>
+
+    <!-- Sales -->
+    <string name="sale_details">Sale details</string>
+    <string name="label_customer">Customer</string>
+    <string name="label_due">Due date</string>
+    <string name="label_items">Items</string>
+    <string name="label_total">Total</string>
+    <string name="line_qty_format">%1$d × %2$s</string>
+    <string name="action_complete_sale">Complete sale</string>
+    <string name="complete_sale_title">Complete this sale?</string>
+    <string name="complete_sale_message">%1$s for %2$s will be marked as completed.</string>
+    <string name="action_complete">Complete</string>
+    <string name="sale_completed">Sale %1$s completed</string>
+
+    <!-- AI -->
+    <string name="ai_title">Flex AI</string>
+    <string name="ai_subtitle">Tell me what you want to do and I\'ll take you there.</string>
+    <string name="ai_input_hint">e.g. \"record a sale\"</string>
+    <string name="cd_send">Send</string>
+    <string name="ai_suggestions">Suggestions</string>
+    <string name="ai_suggest_sell">Record a new sale</string>
+    <string name="ai_suggest_stock">Check stock balances</string>
+    <string name="ai_suggest_report">Open today\'s sales report</string>
+    <string name="ai_suggest_balances">Review customer balances</string>
+    <string name="ai_not_understood">I couldn\'t match that yet. Try one of the suggestions.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_general">General</string>
+    <string name="settings_notifications">Push notifications</string>
+    <string name="settings_notifications_desc">Get alerts for due sales and low stock</string>
+    <string name="settings_auto_print">Auto-print receipts</string>
+    <string name="settings_auto_print_desc">Print a receipt after every completed sale</string>
+    <string name="settings_offline">Offline mode</string>
+    <string name="settings_offline_desc">Queue transactions when there\'s no network</string>
+    <string name="settings_section_about">About</string>
+    <string name="settings_connection">Connection</string>
+    <string name="settings_version">App version</string>
+
+    <!-- Subscription -->
+    <string name="subscription_title">Subscription</string>
+    <string name="plan_name">Pro Plan</string>
+    <string name="plan_status">Active · Renews 31 Dec 2026</string>
+    <string name="plan_price">₦15,000 / month</string>
+    <string name="plan_includes">What\'s included</string>
+    <string name="plan_feature_1">Unlimited sales &amp; stock items</string>
+    <string name="plan_feature_2">Up to 5 PDA devices</string>
+    <string name="plan_feature_3">Customer credit &amp; balances</string>
+    <string name="plan_feature_4">Flex AI automations</string>
+    <string name="action_manage_plan">Manage plan</string>
+    <string name="manage_plan_soon">Plan management will open your billing portal</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Profile</string>
+    <string name="label_user">User ID</string>
+    <string name="label_client">Client ID</string>
+    <string name="label_phone">Phone</string>
+</resources>

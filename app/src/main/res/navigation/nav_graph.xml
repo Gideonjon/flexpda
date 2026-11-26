@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Flow:  serverLogin ─► userLogin ─► dashboard ─┬─► feature (any Quick Action)
+                              │                    ├─► pendingSales ─► saleDetail
+                     forgotPassword (sheet)        ├─► saleDetail
+                                                   └─► aiAssistant (sheet) ─► feature
+    Bottom-bar tabs: dashboard · settings · subscription · profile
+    MainActivity swaps startDestination to dashboard when a session already exists.
+-->
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/serverLoginFragment">
+
+    <!-- Clears everything and returns to the first login screen -->
+    <action
+        android:id="@+id/action_global_logout"
+        app:destination="@id/serverLoginFragment"
+        app:enterAnim="@anim/fade_in"
+        app:exitAnim="@anim/fade_out"
+        app:popUpTo="@id/nav_graph"
+        app:popUpToInclusive="true" />
+
+    <!-- ===== Auth ===== -->
+    <fragment
+        android:id="@+id/serverLoginFragment"
+        android:name="com.flexplus.pda.ui.auth.ServerLoginFragment"
+        android:label="Server login"
+        tools:layout="@layout/fragment_server_login">
+        <action
+            android:id="@+id/action_serverLogin_to_userLogin"
+            app:destination="@id/userLoginFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/userLoginFragment"
+        android:name="com.flexplus.pda.ui.auth.UserLoginFragment"
+        android:label="User login"
+        tools:layout="@layout/fragment_user_login">
+        <action
+            android:id="@+id/action_userLogin_to_dashboard"
+            app:destination="@id/dashboardFragment"
+            app:enterAnim="@anim/fade_in"
+            app:exitAnim="@anim/fade_out"
+            app:popUpTo="@id/nav_graph"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_userLogin_to_forgotPassword"
+            app:destination="@id/forgotPasswordSheet" />
+    </fragment>
+
+    <dialog
+        android:id="@+id/forgotPasswordSheet"
+        android:name="com.flexplus.pda.ui.auth.ForgotPasswordSheet"
+        android:label="Forgot password"
+        tools:layout="@layout/sheet_forgot_password" />
+
+    <!-- ===== Main tabs ===== -->
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="com.flexplus.pda.ui.dashboard.DashboardFragment"
+        android:label="Home"
+        tools:layout="@layout/fragment_dashboard">
+        <action
+            android:id="@+id/action_dashboard_to_feature"
+            app:destination="@id/featureFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+        <action
+            android:id="@+id/action_dashboard_to_pendingSales"
+            app:destination="@id/pendingSalesFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+        <action
+            android:id="@+id/action_dashboard_to_saleDetail"
+            app:destination="@id/saleDetailFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+        <action
+            android:id="@+id/action_dashboard_to_aiAssistant"
+            app:destination="@id/aiAssistantSheet" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.flexplus.pda.ui.settings.SettingsFragment"
+        android:label="Settings"
+        tools:layout="@layout/fragment_settings" />
+
+    <fragment
+        android:id="@+id/subscriptionFragment"
+        android:name="com.flexplus.pda.ui.subscription.SubscriptionFragment"
+        android:label="Subscription"
+        tools:layout="@layout/fragment_subscription" />
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.flexplus.pda.ui.profile.ProfileFragment"
+        android:label="Profile"
+        tools:layout="@layout/fragment_profile" />
+
+    <!-- ===== Detail screens ===== -->
+    <fragment
+        android:id="@+id/featureFragment"
+        android:name="com.flexplus.pda.ui.feature.FeatureFragment"
+        android:label="{title}"
+        tools:layout="@layout/fragment_feature">
+        <argument
+            android:name="title"
+            app:argType="string" />
+        <argument
+            android:name="iconRes"
+            android:defaultValue="@drawable/ic_cube"
+            app:argType="reference" />
+        <argument
+            android:name="tintRes"
+            android:defaultValue="@color/blue_600"
+            app:argType="reference" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/pendingSalesFragment"
+        android:name="com.flexplus.pda.ui.sales.PendingSalesFragment"
+        android:label="Pending sales"
+        tools:layout="@layout/fragment_pending_sales">
+        <action
+            android:id="@+id/action_pendingSales_to_saleDetail"
+            app:destination="@id/saleDetailFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/saleDetailFragment"
+        android:name="com.flexplus.pda.ui.sales.SaleDetailFragment"
+        android:label="Sale details"
+        tools:layout="@layout/fragment_sale_detail">
+        <argument
+            android:name="saleId"
+            app:argType="string" />
+    </fragment>
+
+    <dialog
+        android:id="@+id/aiAssistantSheet"
+        android:name="com.flexplus.pda.ui.ai.AiAssistantSheet"
+        android:label="Flex AI"
+        tools:layout="@layout/sheet_ai_assistant">
+        <action
+            android:id="@+id/action_aiAssistant_to_feature"
+            app:destination="@id/featureFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right"
+            app:popUpTo="@id/aiAssistantSheet"
+            app:popUpToInclusive="true" />
+    </dialog>
+</navigation>

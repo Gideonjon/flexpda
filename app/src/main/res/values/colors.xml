@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand -->
+    <color name="navy_950">#070F24</color>
+    <color name="navy_900">#0A1530</color>
+    <color name="navy_highlight">#1A2A66</color>
+    <color name="mint">#3FE0B2</color>
+    <color name="blue_500">#3D6CF2</color>
+    <color name="blue_600">#2B57E5</color>
+    <color name="blue_700">#1C3DB8</color>
+    <color name="ai_start">#8B5CF6</color>
+    <color name="ai_end">#2B57E5</color>
+
+    <!-- Surfaces & text -->
+    <color name="app_bg">#F4F6FB</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="card_tile">#FAFBFF</color>
+    <color name="stroke_light">#E6EBF5</color>
+    <color name="text_primary">#0F1A3A</color>
+    <color name="text_secondary">#6B7591</color>
+    <color name="text_on_dark_muted">#C9D2E3</color>
+    <color name="error_on_dark">#FF8A8A</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="white_12">#1FFFFFFF</color>
+    <color name="white_20">#33FFFFFF</color>
+    <color name="white_40">#66FFFFFF</color>
+    <color name="white_75">#BFFFFFFF</color>
+    <color name="white_85">#D9FFFFFF</color>
+    <color name="badge_red">#FF4D4F</color>
+
+    <!-- Due badges -->
+    <color name="due_red_bg">#FDECEC</color>
+    <color name="due_red_fg">#E5484D</color>
+    <color name="due_orange_bg">#FFF3E0</color>
+    <color name="due_orange_fg">#E28A00</color>
+    <color name="due_blue_bg">#E6EEFF</color>
+    <color name="due_blue_fg">#2F6FED</color>
+
+    <!-- Quick action icon tints -->
+    <color name="qa_blue">#3B6FF5</color>
+    <color name="qa_teal">#14B8C4</color>
+    <color name="qa_green">#22B07D</color>
+    <color name="qa_coral">#F2705A</color>
+    <color name="qa_purple">#8B5CF6</color>
+    <color name="qa_sky">#0EA5E9</color>
+    <color name="qa_red">#EF4444</color>
+    <color name="qa_amber">#F59E0B</color>
+</resources>

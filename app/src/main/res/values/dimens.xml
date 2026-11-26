@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="screen_padding">16dp</dimen>
+    <dimen name="bottom_bar_margin">16dp</dimen>
+    <dimen name="bottom_bar_height">72dp</dimen>
+    <!-- Space reserved under scrolling content so it clears the floating bottom bar -->
+    <dimen name="bottom_bar_clearance">112dp</dimen>
+    <dimen name="input_corner">14dp</dimen>
+    <dimen name="card_corner">20dp</dimen>
+</resources>
